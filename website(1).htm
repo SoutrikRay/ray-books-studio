@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ray Books Studio | Official Bookshop</title>
+    <style>
+        /* Black and White Theme Styles */
+        :root {
+            --black: #000000;
+            --white: #ffffff;
+            --light-grey: #f4f4f4;
+            --dark-grey: #333333;
+        }
+        
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--white);
+            color: var(--black);
+            line-height: 1.6;
+        }
+        a { text-decoration: none; color: inherit; }
+        
+        /* Navigation */
+        header {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-container img {
+            height: 50px; /* Adjust based on your logo size */
+            width: auto;
+        }
+        nav a { margin-left: 20px; color: var(--white); font-weight: 500; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 1px;}
+        nav a:hover { border-bottom: 2px solid var(--white); }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 5rem 2rem;
+            background-color: var(--light-grey);
+            border-bottom: 2px solid var(--black);
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 2px;}
+        .hero p { font-size: 1.2rem; color: var(--dark-grey); max-width: 600px; margin: 0 auto; }
+
+        /* Bookshop Section */
+        .shop-section {
+            padding: 4rem 5%;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .shop-section h2 { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; text-transform: uppercase; border-bottom: 2px solid var(--black); display: inline-block; padding-bottom: 10px;}
+        
+        .book-display {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .book-image-container {
+            flex: 1;
+            min-width: 300px;
+            max-width: 400px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .book-image-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .book-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        .book-info h3 { font-size: 2rem; margin-top: 0; }
+        .author-name { font-size: 1.2rem; font-style: italic; margin-bottom: 1rem; color: var(--dark-grey); }
+        
+        .pricing {
+            margin: 2rem 0;
+            font-size: 1.5rem;
+        }
+        .original-price { text-decoration: line-through; color: #888; margin-right: 15px; font-size: 1.2rem;}
+        .discount { background-color: var(--black); color: var(--white); padding: 3px 8px; font-size: 0.9rem; font-weight: bold; margin-right: 15px; vertical-align: middle;}
+        .final-price { font-size: 2rem; font-weight: bold; color: var(--black); vertical-align: middle;}
+
+        .buy-btn {
+            display: inline-block;
+            background-color: var(--black);
+            color: var(--white);
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid var(--black);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .buy-btn:hover { background-color: var(--white); color: var(--black); }
+
+        /* Contact Section */
+        .contact-section {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 4rem 5%;
+            text-align: center;
+        }
+        .contact-section h2 { font-size: 2.5rem; margin-bottom: 1rem; text-transform: uppercase;}
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+        }
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            padding: 15px 35px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid var(--white);
+            transition: all 0.3s ease;
+        }
+        .contact-btn:hover { background-color: var(--white); color: var(--black); }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: var(--white);
+            color: var(--black);
+            border-top: 1px solid #ccc;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="D:\Youtube\LOGO.png" alt="Ray Books Studio Logo">
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#books">Shop</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Ray Books Studio</h1>
+        <p>Discover the compelling stories by Soutrik Ray. Order directly from the publisher.</p>
+    </section>
+
+    <section id="books" class="shop-section">
+        <div style="text-align: center;">
+            <h2>Featured Release</h2>
+        </div>
+        
+        <div class="book-display">
+            <div class="book-image-container">
+                <img src="C:\Users\SOUTRIK RAY\Downloads\3rd storybook cover (1).jpg" alt="The Smile That Couldn't Be Silenced Book Cover">
+            </div>
+            
+            <div class="book-info">
+                <h3>The Smile That Couldn't Be Silenced</h3>
+                <div class="author-name">Written by Soutrik Ray</div>
+                <p>Follow a heartwarming and inspiring journey in this beautiful new release. Perfect for readers of all ages who believe in the power of hope and resilience.</p>
+                
+                <div class="pricing">
+                    <span class="original-price">200</span>
+                    <span class="discount">10% OFF</span>
+                    <span class="final-price">180</span>
+                </div>
+                
+                <a href="https://wa.me/9477126397?text=Hi!%20I%20would%20like%20to%20buy%20a%20copy%20of%20'The%20Smile%20That%20Couldnt%20Be%20Silenced'%20for%20180." target="_blank" class="buy-btn">
+                    Buy via WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+        <p>For bulk orders, distribution inquiries, or general questions, please reach out to Ray Books Studio.</p>
+        
+        <div class="contact-links">
+            <a href="mailto:raysoutrik1@gmail.com" class="contact-btn">
+                Email Us
+            </a>
+            
+            <a href="https://wa.me/9477126397" target="_blank" class="contact-btn">
+                Message on WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ray Books Studio. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
